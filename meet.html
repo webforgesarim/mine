@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Book a call | Joseph</title>
+<title>Book a call | Sarim</title>
 <meta name="description" content="Pick a time that works in your timezone and mine. See the overlap, choose a slot and send a request.">
 <meta name="theme-color" content="#0A0F2A">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -57,7 +57,7 @@ fieldset{border:0;margin:0;padding:0}
 <link rel="stylesheet" href="responsive.css">
 </head>
 <body>
-<header class="top"><a class="brand" href="index.html">Joseph<span>.</span></a><a href="index.html">Back to portfolio</a></header>
+<header class="top"><a class="brand" href="index.html">Sarim<span>.</span></a><a href="index.html">Back to portfolio</a></header>
 <main>
   <h1>Book a call</h1>
   <p class="lead">Pick your city and day, and see exactly where your working hours meet mine. Choose a time and send a request.</p>
@@ -180,7 +180,7 @@ fieldset{border:0;margin:0;padding:0}
 
   var text=function(){
     var dur=Math.round((sel.e-sel.s)/6e4),city=$('tz').options[$('tz').selectedIndex].text,tp=$('tp').value.trim();
-    return 'Hi Joseph, I would like a '+dur+' minute call.\n\nTime: '+sel.a.d+', '+sel.a.t+' to '+sel.b.t+' ('+city+')\nIn Pakistan: '+sel.k+' (UTC+5)\nName: '+$('nm').value.trim()+(tp?'\nAbout: '+tp:'')+'\n\nPlease confirm if this works.';
+    return 'Hi Sarim, I would like a '+dur+' minute call.\n\nTime: '+sel.a.d+', '+sel.a.t+' to '+sel.b.t+' ('+city+')\nIn Pakistan: '+sel.k+' (UTC+5)\nName: '+$('nm').value.trim()+(tp?'\nAbout: '+tp:'')+'\n\nPlease confirm if this works.';
   };
   var need=function(){
     if(!sel){$('err').textContent='Please choose a time first.';return false}
@@ -192,7 +192,7 @@ fieldset{border:0;margin:0;padding:0}
   $('ics').onclick=function(){
     if(!need())return;
     var z=function(ms){return new Date(ms).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'')};
-    var body=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Joseph//Call request//EN','BEGIN:VEVENT','UID:'+sel.s+'@Joseph','DTSTAMP:'+z(Date.now()),'DTSTART:'+z(sel.s),'DTEND:'+z(sel.e),'SUMMARY:Call with Joseph (requested, not yet confirmed)','DESCRIPTION:Requested time. Joseph will confirm.','END:VEVENT','END:VCALENDAR'].join('\r\n');
+    var body=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Sarim//Call request//EN','BEGIN:VEVENT','UID:'+sel.s+'@Sarim','DTSTAMP:'+z(Date.now()),'DTSTART:'+z(sel.s),'DTEND:'+z(sel.e),'SUMMARY:Call with Sarim (requested, not yet confirmed)','DESCRIPTION:Requested time. Sarim will confirm.','END:VEVENT','END:VCALENDAR'].join('\r\n');
     var a=document.createElement('a');
     a.href=URL.createObjectURL(new Blob([body],{type:'text/calendar'}));a.download='call-with-Webforge Studioics';
     document.body.appendChild(a);a.click();a.remove();

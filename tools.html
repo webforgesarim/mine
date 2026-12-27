@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Free security tools – Joseph</title>
+<title>Free security tools – Sarim</title>
 <meta name="description" content="Free browser-based tools: password checker, hash generator, Base64, JWT decoder and password generator. Nothing leaves your device.">
 <meta name="theme-color" content="#0B1023">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 rx=%2722%27 fill=%27%23E8480C%27/%3E%3Ctext x=%2750%27 y=%2772%27 font-size=%2770%27 font-weight=%27800%27 text-anchor=%27middle%27 fill=%27white%27 font-family=%27Arial%27%3EA%3C/text%3E%3C/svg%3E">
@@ -72,7 +72,7 @@ footer{border-top:1px solid var(--line);padding:1.5rem 0 2rem;color:var(--mute);
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a class="brand" href="index.html">Joseph<span>.</span></a>
+  <a class="brand" href="index.html">Sarim<span>.</span></a>
   <div class="nav"><a href="index.html">Back to portfolio</a><button class="tbtn" id="theme" type="button">Theme</button></div>
 </div></header>
 
@@ -136,7 +136,7 @@ footer{border-top:1px solid var(--line);padding:1.5rem 0 2rem;color:var(--mute);
       <h2 id="h7t">Watch an attacker work</h2>
       <p class="d">A simulation of how real password guessing goes. Use an example password, not one you really use. Nothing is sent anywhere.</p>
       <label for="atin">Password to attack</label>
-      <div class="row"><input id="atin" type="text" autocomplete="off" spellcheck="false" placeholder="Try: Joseph@123" style="flex:1;min-width:0"><button class="btn fill" id="atgo" type="button">Start attack</button></div>
+      <div class="row"><input id="atin" type="text" autocomplete="off" spellcheck="false" placeholder="Try: Sarim@123" style="flex:1;min-width:0"><button class="btn fill" id="atgo" type="button">Start attack</button></div>
       <pre class="out" id="atout" role="log" aria-live="polite" style="min-height:230px"></pre>
       <p class="res" id="atres" aria-live="polite"></p>
       <p class="hint" id="atnote"></p>
@@ -281,12 +281,12 @@ $('jin').oninput=()=>{
 };
 $('jsample').onclick=()=>{
   const n=Math.floor(Date.now()/1000);
-  $('jin').value=enc({alg:'HS256',typ:'JWT'})+'.'+enc({sub:'1234',name:'Joseph',iat:n,exp:n+3600})+'.sample-signature';
+  $('jin').value=enc({alg:'HS256',typ:'JWT'})+'.'+enc({sub:'1234',name:'Sarim',iat:n,exp:n+3600})+'.sample-signature';
   $('jin').oninput();
 };
 
 /* attacker demo */
-const atkWords='password,admin,welcome,login,letmein,monkey,dragon,master,sunshine,princess,football,baseball,iloveyou,qwerty,abc,hello,freedom,shadow,secret,cheese,ninja,mustang,trustno,whatever,starwars,pakistan,lahore,karachi,multan,islamabad,allah,bismillah,cricket,khan,ali,ahmed,hassan,Joseph,webforge studio,test,user,root,guest,love,angel,flower,summer,winter,jesus,michael,jordan,superman,batman,pepper,ginger,soccer,hockey,killer,hunter,tiger,lion,computer,internet,google,facebook,whatsapp,iphone,samsung'.split(',');
+const atkWords='password,admin,welcome,login,letmein,monkey,dragon,master,sunshine,princess,football,baseball,iloveyou,qwerty,abc,hello,freedom,shadow,secret,cheese,ninja,mustang,trustno,whatever,starwars,pakistan,lahore,karachi,multan,islamabad,allah,bismillah,cricket,khan,ali,ahmed,hassan,Sarim,webforge studio,test,user,root,guest,love,angel,flower,summer,winter,jesus,michael,jordan,superman,batman,pepper,ginger,soccer,hockey,killer,hunter,tiger,lion,computer,internet,google,facebook,whatsapp,iphone,samsung'.split(',');
 const atkSuf=['','1','12','123','1234','12345','!','@','@123','#1','786','2023','2024','2025','2026'];
 const atkLeet=s=>s.replace(/a/gi,'@').replace(/o/gi,'0').replace(/e/gi,'3').replace(/i/gi,'1').replace(/s/gi,'$');
 const atkTime=s=>{

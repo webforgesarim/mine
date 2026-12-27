@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Firewall Defence – Joseph</title>
+<title>Firewall Defence – Sarim</title>
 <meta name="description" content="A small game: block attacks, let real customers through. Learn to spot SQL injection, phishing and malware.">
 <meta name="theme-color" content="#0A0F2A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -56,7 +56,7 @@ h1,h2{font-family:var(--display);margin:0;letter-spacing:-.03em;line-height:1.05
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a class="brand" href="index.html">Joseph<span>.</span></a>
+  <a class="brand" href="index.html">Sarim<span>.</span></a>
   <nav><a href="tools.html">Tools</a><a href="index.html">Back to portfolio</a></nav>
 </div></header>
 
@@ -96,7 +96,7 @@ h1,h2{font-family:var(--display);margin:0;letter-spacing:-.03em;line-height:1.05
 const $=id=>document.getElementById(id);
 const stage=$('stage');
 const BAD=[["' OR 1=1 --","SQL injection"],["\u003Cscript\u003Esteal()\u003C/script\u003E","cross-site scripting"],["login attempt #500","brute force"],["Verify your bank now!","phishing"],["invoice.exe","malware"],["GET /../../etc/passwd","path traversal"],["admin' --","SQL injection"],["Your prize is waiting","phishing"]];
-const GOOD=["GET /home","Order #482","Login: Joseph","POST /contact","GET logo.png","GET /pricing","Order #911","GET /about"];
+const GOOD=["GET /home","Order #482","Login: Sarim","POST /contact","GET logo.png","GET /pricing","Order #911","GET /about"];
 let S=null,raf=0,last=0,wait=0;
 const best=()=>{try{return +localStorage.getItem('dbest')||0}catch(e){return 0}};
 const setBest=v=>{try{localStorage.setItem('dbest',v)}catch(e){}};

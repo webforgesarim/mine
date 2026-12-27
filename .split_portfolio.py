@@ -32,13 +32,13 @@ def remove_sections(text, ids):
 index = remove_sections(s, ["lab", "terminal", "security", "skills", "estimate", "process", "ctf", "faq"])
 index = index.replace('<a href="#lab">Tech lab</a>', '<a href="lab.html#lab">Lab</a>', 1)
 index = index.replace(
-    "<title>Joseph – Web developer at webforgestudio</title>",
-    "<title>Joseph | Web Developer at webforgestudio</title>",
+    "<title>Sarim – Web developer at webforgestudio</title>",
+    "<title>Sarim | Web Developer at webforgestudio</title>",
     1,
 )
 index = index.replace(
-    '<meta name="description" content="Joseph builds fast, secure websites and web apps for businesses. Founder of webforgestudio Pvt. Ltd.">',
-    '<meta name="description" content="Joseph builds fast, secure websites and web apps for businesses. Explore work, services and project plans.">',
+    '<meta name="description" content="Sarim builds fast, secure websites and web apps for businesses. Founder of webforgestudio Pvt. Ltd.">',
+    '<meta name="description" content="Sarim builds fast, secure websites and web apps for businesses. Explore work, services and project plans.">',
     1,
 )
 index = re.sub(r"<style>.*?</style>", '<link rel="stylesheet" href="style.css">', index, count=1, flags=re.S)
@@ -50,10 +50,10 @@ lab = s
 lab = remove_sections(lab, ["work", "services", "why", "about", "experience", "plans"])
 lab = re.sub(r'<div class="hero">.*?<div class="mq"', '<div class="mq"', lab, count=1, flags=re.S)
 lab = re.sub(r'<div class="mq"[^>]*>.*?</div>\s*</div>', "", lab, count=1, flags=re.S)
-lab = lab.replace("<title>Joseph – Web developer at webforgestudio</title>", "<title>Joseph Lab | Technical Projects and Tools</title>", 1)
+lab = lab.replace("<title>Sarim – Web developer at webforgestudio</title>", "<title>Sarim Lab | Technical Projects and Tools</title>", 1)
 lab = lab.replace(
-    '<meta name="description" content="Joseph builds fast, secure websites and web apps for businesses. Founder of webforgestudio Pvt. Ltd.">',
-    '<meta name="description" content="Explore Joseph\'s technical lab, security checklist, terminal, estimator and coding puzzles.">',
+    '<meta name="description" content="Sarim builds fast, secure websites and web apps for businesses. Founder of webforgestudio Pvt. Ltd.">',
+    '<meta name="description" content="Explore Sarim\'s technical lab, security checklist, terminal, estimator and coding puzzles.">',
     1,
 )
 lab = lab.replace('<a class="brand" href="#top">', '<a class="brand" href="index.html">', 1)

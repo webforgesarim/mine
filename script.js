@@ -58,7 +58,7 @@
   };
   var msg=function(){
     var em=q('cemail').value.trim();
-    return 'Hi Joseph, my name is '+q('cname').value.trim()+'.\nProject type: '+q('ctype').value+'.\n\n'+q('cmsg').value.trim()+(em?'\n\nReply to: '+em:'');
+    return 'Hi Sarim, my name is '+q('cname').value.trim()+'.\nProject type: '+q('ctype').value+'.\n\n'+q('cmsg').value.trim()+(em?'\n\nReply to: '+em:'');
   };
   q('cwa').addEventListener('click',function(){
     if(check())window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg()),'_blank','noopener');
@@ -118,13 +118,13 @@
     }
   };
   var bashSteps=[
-    ['g','Joseph@webforgestudio:~$ ',0],['','whoami\n',55,350],
+    ['g','Sarim@webforgestudio:~$ ',0],['','whoami\n',55,350],
     ['c','web developer, Linux user\n',0,500],
-    ['g','Joseph@webforgestudio:~$ ',0],['','uname -s\n',55,300],
+    ['g','Sarim@webforgestudio:~$ ',0],['','uname -s\n',55,300],
     ['c','Linux\n',0,500],
-    ['g','Joseph@webforgestudio:~$ ',0],['','ls projects/\n',55,300],
+    ['g','Sarim@webforgestudio:~$ ',0],['','ls projects/\n',55,300],
     ['c','webforgestudio-store  hisaab  clinicq\n',0,600],
-    ['g','Joseph@webforgestudio:~$ ',0],['','sudo ufw status\n',55,300],
+    ['g','Sarim@webforgestudio:~$ ',0],['','sudo ufw status\n',55,300],
     ['y','Status: active\n',0,0]
   ];
   var pySteps=[
@@ -168,7 +168,7 @@
   (function(){
     var out=q('tout'),inp=q('tin'),box=q('tbox');
     if(!out||!inp)return;
-    var hist=[],hp=0,P='visitor@Joseph:~$ ';
+    var hist=[],hp=0,P='visitor@Sarim:~$ ';
     var line=function(txt,cls){
       var d=document.createElement('div');
       if(cls)d.className=cls;
@@ -177,7 +177,7 @@
     };
     var lines=function(arr,cls){arr.forEach(function(t){line(t,cls)})};
     var files={
-      'about.txt':['Joseph, web developer and founder of webforgestudio Pvt. Ltd.','I build fast, secure websites and web apps, start to finish.'],
+      'about.txt':['Sarim, web developer and founder of webforgestudio Pvt. Ltd.','I build fast, secure websites and web apps, start to finish.'],
       'skills.txt':['Web:        HTML, CSS, JavaScript, Node.js','Systems:    Linux, Bash, SSH, Nginx','Scripting:  Python, automation','Security:   OWASP Top 10, Nmap, Burp Suite (labs and permitted tests)'],
       'projects.txt':['2025  webforgestudio Store    online shop','2025  Hisaab              expense tracker','2024  ClinicQ             appointment booking','2024  Noor Academy site   marketing site'],
       'contact.txt':['Email:  '+MAIL,'Tip: type  goto contact  to jump to the form.']
@@ -399,7 +399,7 @@
     if(!btn)return;
     var UR={
       'Work':'کام','Services':'خدمات','Tech lab':'ٹیک لیب','Plans':'پیکجز','About':'تعارف','Skills':'مہارتیں','Experience':'تجربہ','Contact':'رابطہ','Tools':'ٹولز','Theme':'تھیم','Menu':'مینو','Search':'تلاش',
-      'Joseph, web developer and founder of webforgestudio Pvt. Ltd. Open for new projects.':'آدم، ویب ڈویلپر اور کراؤن ٹیک پرائیویٹ لمیٹڈ کے بانی۔ نئے پروجیکٹس کے لیے دستیاب۔',
+      'Sarim, web developer and founder of webforgestudio Pvt. Ltd. Open for new projects.':'آدم، ویب ڈویلپر اور کراؤن ٹیک پرائیویٹ لمیٹڈ کے بانی۔ نئے پروجیکٹس کے لیے دستیاب۔',
       'I build websites and apps that people actually finish using.':'میں ایسی ویب سائٹس اور ایپس بناتا ہوں جنہیں لوگ واقعی آخر تک استعمال کرتے ہیں۔',
       'From a first landing page to a full booking or shop system, I design, code and launch it myself, so one person owns the result.':'پہلے لینڈنگ پیج سے لے کر مکمل بکنگ یا آن لائن شاپ سسٹم تک، میں خود ڈیزائن کرتا ہوں، کوڈ لکھتا ہوں اور لانچ کرتا ہوں، تاکہ نتیجے کی ذمہ داری ایک ہی شخص کی ہو۔',
       'See my work':'میرا کام دیکھیں','Start a project':'پروجیکٹ شروع کریں',
